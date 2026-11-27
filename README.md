@@ -1,4 +1,4 @@
-# AVK engineering guidance
+# Engineering guidance
 
 A configuration-only workspace for reusable AI-assisted software engineering guidance. It contains repository instructions, specialist agents, skills, and generic engineering documentation—no application code or application-specific business-domain assumptions.
 
